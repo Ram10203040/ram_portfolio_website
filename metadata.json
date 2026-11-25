@@ -1,0 +1,5 @@
+{
+  "name": "POS Performance Dashboard",
+  "description": "Interactive Point of Sale operational analytics dashboard tracking service requests, SLA compliance, straight-through processing, backlog ageing, and premium collections.",
+  "requestFramePermissions": []
+}

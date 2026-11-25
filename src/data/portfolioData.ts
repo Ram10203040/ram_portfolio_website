@@ -1,0 +1,214 @@
+/**
+ * ============================================================================
+ * PORTFOLIO PROFILE & RESUME DATA
+ * ============================================================================
+ * Edit this file to update your portrait photo, bio, experience, skills,
+ * certifications, or contact details without touching layout components.
+ */
+
+export const PROFILE = {
+  name: 'Ram Surat',
+  shortName: 'Ram Surat',
+  headlineRole: 'Quality Assurance | Data Analytics | AI Automation',
+  specialties: 'Quality Excellence · Business Intelligence · Process Automation',
+  tagline:
+    'Combining 13+ years of quality and operations experience with data analytics and AI-enabled automation to solve business problems and improve performance.',
+  location: 'Ghaziabad, Uttar Pradesh, India',
+
+  // Swap this path with any file inside /public/assets/ to update your hero photo
+  portraitUrl: '/assets/aistudio/Photo_ff90432f.jpg',
+  portraitAlt: 'Portrait of Ram Surat, Quality Assurance, Data Analytics and AI Automation Professional',
+
+  // Direct link to your resume PDF
+  resumePdfUrl: '/assets/aistudio/Ram_Surat_Quality_Analytics_Automation_Resume_26650cca.pdf',
+
+  summaryParagraphs: [
+    'Quality and operations professional with 13+ years of experience in the ITES/IT industry, primarily across Quality Assurance, customer support operations, quality governance, performance monitoring, and process improvement.',
+    'Experienced in quality audits, internal and external calibrations, performance reporting, root cause analysis, and identifying operational improvement opportunities across voice, chat, and email support. Also brings hands-on project experience with Power BI, DAX, Excel, MySQL, PostgreSQL, and Python fundamentals.',
+    'Contributed to 50+ AI-enabled automation and process-improvement initiatives, helping streamline repetitive workflows and achieve reported productivity improvements of approximately 18%.',
+  ],
+
+  contact: {
+    email: 'ramji955@yahoo.com',
+    phoneDisplay: '+91 9116414445',
+    phoneHref: 'tel:+919116414445',
+    linkedinUrl: 'https://linkedin.com/in/ram-surat',
+    linkedinLabel: 'linkedin.com/in/ram-surat',
+    githubUrl: 'https://github.com/Ram10203040',
+    githubLabel: 'github.com/Ram10203040',
+  },
+} as const;
+
+export interface ImpactMetric {
+  value: string;
+  label: string;
+  context: string;
+}
+
+export const IMPACT_METRICS: ImpactMetric[] = [
+  {
+    value: '13+ yrs',
+    label: 'Professional Experience',
+    context: 'ITES/IT experience, primarily in Quality Assurance & Operations',
+  },
+  {
+    value: '50+',
+    label: 'Automation Initiatives',
+    context: 'AI-enabled workflow automation & process improvement',
+  },
+  {
+    value: '18%',
+    label: 'Productivity Improvement',
+    context: 'Reported efficiency gains across targeted workflows',
+  },
+  {
+    value: '4 Projects',
+    label: 'Analytics Portfolio',
+    context: 'Power BI, SQL, Excel & operational analytics projects',
+  },
+];
+
+export interface ExperienceItem {
+  id: string;
+  company: string;
+  role: string;
+  account?: string;
+  period: string;
+  highlights: string[];
+}
+
+export const EXPERIENCE: ExperienceItem[] = [
+  {
+    id: 'taskus',
+    company: 'TaskUs',
+    role: 'Product Automation Support Specialist',
+    period: 'Jan 2025 – Feb 2026',
+    highlights: [
+      'Partnered with Operations, Quality, Training, and account stakeholders to identify workflow inefficiencies, recurring manual work, and process pain points.',
+      'Reviewed workflows and requirements to assess AI/automation opportunities, including SOP retrieval, information searching, summarization, content checks, and case documentation.',
+      'Contributed to 30+ automation and process-improvement initiatives associated with reported productivity gains of approximately 18–20%.',
+      'Documented process observations, requirements, use cases, and improvement actions to support stakeholder discussions and solution refinement.',
+    ],
+  },
+  {
+    id: 'tech-mahindra',
+    company: 'Tech Mahindra',
+    role: 'Senior Quality Analyst',
+    account: 'Aultice USA, IT Helpdesk',
+    period: 'Mar 2022 – Dec 2024',
+    highlights: [
+      'Prepared weekly quality reports and dashboards showing agent/team performance, recurring defects, trends, opportunity areas, and corrective action plans.',
+      'Analyzed QA and CSAT performance gaps and conducted Root Cause Analysis (RCA) to isolate process, knowledge, and execution issues.',
+      'Monitored voice, chat, and email interactions using Verint and internal QA tools to support audit analysis and operational reporting.',
+      'Led internal calibration sessions with Operations, Training, and client stakeholders to align evaluation standards and delivered quality huddles and refresher coaching.',
+    ],
+  },
+  {
+    id: 'concentrix',
+    company: 'Concentrix',
+    role: 'Quality Analyst',
+    account: 'AT&T Technical Support',
+    period: 'Nov 2018 – Feb 2022',
+    highlights: [
+      'Prepared daily, weekly, monthly, and quarterly reports monitoring QA, CSAT, FCR, and AHT to uncover trends and operational improvement opportunities.',
+      'Conducted focused and random audits, investigated recurring quality issues, and shared actionable findings with agents and Operations leadership.',
+      'Participated in client calibrations and delivered pre-shift and post-shift huddles to reinforce process adherence and customer experience.',
+    ],
+  },
+  {
+    id: 'teleperformance-qa',
+    company: 'Teleperformance',
+    role: 'Quality Analyst',
+    account: 'Sony Xperia, Huawei & Symantec',
+    period: 'Mar 2015 – Nov 2018',
+    highlights: [
+      'Monitored calls, chats, and emails; analyzed audit defects and quality trends; participated in internal and external calibration sessions.',
+      'Prepared Training Needs Identification (TNI) inputs and supported Performance Improvement Plans (PIPs) for developing agents.',
+    ],
+  },
+  {
+    id: 'teleperformance-sme',
+    company: 'Teleperformance',
+    role: 'Customer Care Executive / SME',
+    period: 'Nov 2012 – Feb 2014',
+    highlights: [
+      'Handled frontline customer support escalations and supported new-hire mentoring and operational knowledge transfer.',
+    ],
+  },
+];
+
+export interface SkillGroup {
+  category: string;
+  items: string[];
+}
+
+export const SKILL_GROUPS: SkillGroup[] = [
+  {
+    category: 'BI & Reporting',
+    items: [
+      'Power BI',
+      'DAX',
+      'Power Query',
+      'Microsoft Excel',
+      'Pivot Tables',
+      'KPI Dashboards',
+      'Trend Reporting',
+    ],
+  },
+  {
+    category: 'SQL & Data',
+    items: [
+      'MySQL',
+      'PostgreSQL',
+      'Joins & Aggregations',
+      'CTEs & Window Functions',
+      'SQL Views',
+      'Data Validation',
+    ],
+  },
+  {
+    category: 'Quality & Process',
+    items: [
+      'QA Scorecards',
+      'QA / CSAT / FCR / AHT Reporting',
+      'Root Cause Analysis (RCA)',
+      'Pareto Analysis',
+      'Lean Six Sigma',
+      'DMAIC',
+      'Calibration Governance',
+    ],
+  },
+  {
+    category: 'Enterprise Tools',
+    items: ['Verint', 'NICE', 'Avaya', 'Salesforce', 'Zendesk', 'SharePoint', 'Confluence'],
+  },
+  {
+    category: 'Automation & Additional',
+    items: ['Python Fundamentals', 'Data Automation', 'AI Tools for Workflow Analysis', 'BRD / FRD / FSD Documentation'],
+  },
+];
+
+export const CORE_STRENGTHS: string[] = [
+  'Quality governance',
+  'Operational KPI reporting',
+  'Trend & defect analysis',
+  'Data validation',
+  'Root cause analysis (RCA)',
+  'Calibration alignment',
+  'Agent coaching',
+  'Stakeholder collaboration',
+  'Process improvement',
+];
+
+export const EDUCATION = {
+  degree: 'B.Tech, Information Technology',
+  institution: 'Bhagwant University, Ajmer',
+  year: '2012',
+};
+
+export const CERTIFICATIONS: string[] = [
+  'Lean Six Sigma Green Belt',
+  'Critical Thinking in the AI Era (HP LIFE)',
+  'Microsoft Excel — Beginner to Advanced',
+  'Data Analyst Bootcamp',
+];

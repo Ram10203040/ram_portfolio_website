@@ -1,0 +1,29 @@
+
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache and temporary files
+__pycache__/
+*.py[cod]
+
+# Power BI backup and temporary files
+*.bak
+*.tmp
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# AI Studio temporary artifacts
+.aistudio/
+# Personal documents
+*Resume*.pdf
