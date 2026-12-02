@@ -144,47 +144,37 @@ export interface SkillGroup {
 
 export const SKILL_GROUPS: SkillGroup[] = [
   {
-    category: 'BI & Reporting',
+    category: 'Data Analytics & BI',
     items: [
-      'Power BI',
-      'DAX',
-      'Power Query',
-      'Microsoft Excel',
-      'Pivot Tables',
-      'KPI Dashboards',
-      'Trend Reporting',
+      'Power BI', 'DAX', 'Power Query', 'Microsoft Excel',
+      'SQL (MySQL & PostgreSQL)', 'Python', 'Pandas', 'NumPy',
+      'Data Cleaning & Validation', 'KPI Dashboards', 'Trend Analysis',
     ],
   },
   {
-    category: 'SQL & Data',
+    category: 'Web Technologies & Development',
     items: [
-      'MySQL',
-      'PostgreSQL',
-      'Joins & Aggregations',
-      'CTEs & Window Functions',
-      'SQL Views',
-      'Data Validation',
+      'HTML', 'CSS', 'JavaScript', 'Bootstrap', 'Tailwind CSS', 'React', 'Vite',
     ],
   },
   {
-    category: 'Quality & Process',
+    category: 'Quality & Process Excellence',
     items: [
-      'QA Scorecards',
-      'QA / CSAT / FCR / AHT Reporting',
-      'Root Cause Analysis (RCA)',
-      'Pareto Analysis',
-      'Lean Six Sigma',
-      'DMAIC',
-      'Calibration Governance',
+      'QA Scorecards', 'QA / CSAT / FCR / AHT Reporting',
+      'Root Cause Analysis (RCA)', 'Pareto Analysis', 'Lean Six Sigma',
+      'DMAIC', 'Calibration Governance',
+    ],
+  },
+  {
+    category: 'Automation & Productivity',
+    items: [
+      'Selenium with Python', 'AI Tools for Workflow Analysis',
+      'Workflow Automation', 'BRD / FRD / FSD Documentation',
     ],
   },
   {
     category: 'Enterprise Tools',
     items: ['Verint', 'NICE', 'Avaya', 'Salesforce', 'Zendesk', 'SharePoint', 'Confluence'],
-  },
-  {
-    category: 'Automation & Additional',
-    items: ['Python Fundamentals', 'Data Automation', 'AI Tools for Workflow Analysis', 'BRD / FRD / FSD Documentation'],
   },
 ];
 
