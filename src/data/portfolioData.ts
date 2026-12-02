@@ -101,6 +101,7 @@ export const EXPERIENCE: ExperienceItem[] = [
       'Analyzed QA and CSAT performance gaps and conducted Root Cause Analysis (RCA) to isolate process, knowledge, and execution issues.',
       'Monitored voice, chat, and email interactions using Verint and internal QA tools to support audit analysis and operational reporting.',
       'Led internal calibration sessions with Operations, Training, and client stakeholders to align evaluation standards and delivered quality huddles and refresher coaching.',
+      'Performed internal compliance audits covering call disconnections, short calls, agent conduct, CRM/ticket integrity, zero-tolerance violations, customer verification, and information security.'
     ],
   },
   {
@@ -113,6 +114,7 @@ export const EXPERIENCE: ExperienceItem[] = [
       'Prepared daily, weekly, monthly, and quarterly reports monitoring QA, CSAT, FCR, and AHT to uncover trends and operational improvement opportunities.',
       'Conducted focused and random audits, investigated recurring quality issues, and shared actionable findings with agents and Operations leadership.',
       'Participated in client calibrations and delivered pre-shift and post-shift huddles to reinforce process adherence and customer experience.',
+      'Performed internal compliance checks across customer interactions and CRM records, including call avoidance, survey manipulation, ticket disposition accuracy, mandatory disclosures, and customer data protection.'
     ],
   },
   {
@@ -124,6 +126,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     highlights: [
       'Monitored calls, chats, and emails; analyzed audit defects and quality trends; participated in internal and external calibration sessions.',
       'Prepared Training Needs Identification (TNI) inputs and supported Performance Improvement Plans (PIPs) for developing agents.',
+      'Performed internal compliance audits across voice, chat, and email, checking short calls, disconnections, agent conduct, legal disclosures, CRM integrity, customer authentication, and secure handling of customer information.'
     ],
   },
   {
@@ -178,8 +181,43 @@ export const SKILL_GROUPS: SkillGroup[] = [
   },
 ];
 
+export const COMPLIANCE_AUDIT_AREAS = [
+  {
+    category: 'Call & Interaction Compliance',
+    items: [
+      'Validated genuine call disconnections, callback adherence and short calls (typically 5–30 seconds) to identify possible call avoidance or technical issues.',
+      'Reviewed voice, chat and email interactions for rude, abusive, unprofessional or otherwise non-compliant conduct.',
+      'Checked adherence to mandatory legal disclaimers and call-recording disclosures.',
+    ],
+  },
+  {
+    category: 'Fraud & Metric Integrity',
+    items: [
+      'Reviewed CRM records for potential survey manipulation, including unauthorised changes to customer email addresses or contact details intended to prevent DSAT survey triggers.',
+      'Checked ticket dispositions and wrap-up notes for inaccurate statuses, false closures and potential metric manipulation.',
+      'Identified and escalated zero-tolerance concerns such as intentional call avoidance, survey tampering, unauthorised account disclosure and falsified ticket statuses.',
+    ],
+  },
+  {
+    category: 'Information Security & Data Protection',
+    items: [
+      'Monitored compliance with credential-sharing policies and workstation security, including locking systems when unattended.',
+      'Checked customer identity verification and security-question procedures before account information was shared or changes were made.',
+      'Reviewed the secure handling of customer personal information (PII) and payment details, including use of approved channels and ticket notes.',
+    ],
+  },
+  {
+    category: 'Social Media & Customer Data Protection',
+    items: [
+      'Checked that public social media complaints were moved to private communication channels before agents requested personal or account information.',
+    ],
+  },
+] as const;
+
 export const CORE_STRENGTHS: string[] = [
   'Quality governance',
+  'Internal compliance auditing',
+  'Fraud & metric integrity checks',
   'Operational KPI reporting',
   'Trend & defect analysis',
   'Data validation',
