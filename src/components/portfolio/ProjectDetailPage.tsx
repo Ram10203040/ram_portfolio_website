@@ -460,7 +460,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
               </div>
             )}
           </div>
-          <ul className="flex flex-col justify-center space-y-4 lg:col-span-8">
+          <ul className="flex flex-col justify-center space-y-4 lg:col-span-8 lg:self-center">
             {project.keyFindings.map((finding, idx) => (
               <li
                 key={idx}
