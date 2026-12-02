@@ -25,6 +25,7 @@ import {
 } from '../../data/portfolioData';
 import { PROJECTS, ProjectCategory } from '../../data/projectsData';
 import { OrganicPhotoFrame } from './OrganicPhotoFrame';
+import { OpportunityMarquee } from './OpportunityMarquee';
 import { ProjectVisualPreview } from './ProjectVisualPreview';
 import aboutWorkspaceImg from '../../assets/images/about_analytics_workspace_1795276654237.jpg';
 import experienceWorkflowImg from '../../assets/images/experience_workflow_visual_1795276650752.jpg';
@@ -220,6 +221,8 @@ export const PortfolioView: React.FC<PortfolioViewProps> = ({
             ))}
           </div>
         </section>
+
+        <OpportunityMarquee />
 
         {/* ================================================================
             SECTION 3: ABOUT & BACKGROUND
