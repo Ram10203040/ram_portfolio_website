@@ -139,6 +139,8 @@ export const PortfolioView: React.FC<PortfolioViewProps> = ({
         )}
       </header>
 
+      <OpportunityMarquee />
+
       <main className="mx-auto max-w-[1200px] px-6">
         {/* ================================================================
             SECTION 1 & 2: HERO SPLIT + ORGANIC BLOB PHOTO FRAME
@@ -221,8 +223,6 @@ export const PortfolioView: React.FC<PortfolioViewProps> = ({
             ))}
           </div>
         </section>
-
-        <OpportunityMarquee />
 
         {/* ================================================================
             SECTION 3: ABOUT & BACKGROUND
