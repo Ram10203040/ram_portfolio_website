@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import {
   CERTIFICATIONS,
+  COMPLIANCE_AUDIT_AREAS,
   CORE_STRENGTHS,
   EDUCATION,
   EXPERIENCE,
@@ -485,11 +486,47 @@ export const PortfolioView: React.FC<PortfolioViewProps> = ({
         </section>
 
         {/* ================================================================
-            SECTION 6: TECHNICAL SKILLS MATRIX
+            SECTION 6: INTERNAL COMPLIANCE & RISK AUDITING
+           ================================================================ */}
+        <section id="compliance" className="scroll-mt-20 border-t border-[#132E3F] py-12 lg:py-16">
+          <div className="max-w-3xl">
+            <p className="text-xs font-medium text-[#2DD4BF]">04. Compliance &amp; Risk Auditing</p>
+            <h2
+              className="mt-2 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl"
+              style={{ textWrap: 'balance' }}
+            >
+              Internal compliance auditing as part of QA
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-[#9BB7C7]">
+              Alongside regular quality assurance responsibilities at Teleperformance, Concentrix and Tech Mahindra,
+              performed internal compliance checks to identify process violations, potential metric manipulation,
+              customer-data risks and zero-tolerance concerns for escalation.
+            </p>
+          </div>
+
+          <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
+            {COMPLIANCE_AUDIT_AREAS.map((area) => (
+              <article key={area.category} className="rounded-xl border border-[#18384D] bg-[#091E2C] p-6">
+                <h3 className="font-display text-base font-bold text-white">{area.category}</h3>
+                <ul className="mt-4 space-y-3 text-sm leading-relaxed text-[#B8D0DD]">
+                  {area.items.map((item, idx) => (
+                    <li key={idx} className="flex gap-2.5">
+                      <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-[#2DD4BF]" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        {/* ================================================================
+            SECTION 7: TECHNICAL SKILLS MATRIX
            ================================================================ */}
         <section id="skills" className="scroll-mt-20 border-t border-[#132E3F] py-12 lg:py-16">
           <div className="max-w-2xl">
-            <p className="text-xs font-medium text-[#2DD4BF]">04. Technical Skills</p>
+            <p className="text-xs font-medium text-[#2DD4BF]">05. Technical Skills</p>
             <h2
               className="mt-2 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl"
               style={{ textWrap: 'balance' }}
@@ -511,13 +548,13 @@ export const PortfolioView: React.FC<PortfolioViewProps> = ({
         </section>
 
         {/* ================================================================
-            SECTION 7: CONTACT SECTION
+            SECTION 8: CONTACT SECTION
            ================================================================ */}
         <section id="contact" className="scroll-mt-20 border-t border-[#132E3F] py-12 lg:py-16">
           <div className="rounded-2xl border border-[#193E54] bg-[#091E2C] p-8 lg:p-12">
             <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
               <div className="min-w-0 lg:col-span-6">
-                <p className="text-xs font-medium text-[#2DD4BF]">05. Contact</p>
+                <p className="text-xs font-medium text-[#2DD4BF]">06. Contact</p>
                 <h2
                   className="mt-2 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl"
                   style={{ textWrap: 'balance' }}
