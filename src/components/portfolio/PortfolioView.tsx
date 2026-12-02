@@ -179,7 +179,7 @@ export const PortfolioView: React.FC<PortfolioViewProps> = ({
                 <span>{PROFILE.location}</span>
               </div>
 
-              <div className="mt-8 flex flex-wrap items-center gap-3.5">
+              <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5 lg:justify-start">
                 <a
                   href="#projects"
                   className="inline-flex items-center gap-2 rounded-lg bg-[#2DD4BF] px-5 py-2.5 text-sm font-semibold text-[#051822] transition-colors duration-150 hover:bg-[#5EEAD4] whitespace-nowrap shrink-0"
@@ -187,14 +187,6 @@ export const PortfolioView: React.FC<PortfolioViewProps> = ({
                   <span>Explore Projects</span>
                   <ArrowUpRight className="h-4 w-4" />
                 </a>
-                <button
-                  type="button"
-                  onClick={onLaunchPosDashboard}
-                  className="inline-flex items-center gap-2 rounded-lg border border-[#23526E] bg-[#0B2333] px-5 py-2.5 text-sm font-medium text-[#E6F1F5] transition-colors duration-150 hover:border-[#2DD4BF] hover:bg-[#0F2F43] whitespace-nowrap shrink-0"
-                >
-                  <BarChart3 className="h-4 w-4 text-[#2DD4BF]" />
-                  <span>Open Live POS Dashboard</span>
-                </button>
               </div>
             </div>
 
