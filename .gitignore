@@ -26,4 +26,6 @@ Thumbs.db
 # AI Studio temporary artifacts
 .aistudio/
 # Personal documents
+# Ignore resume PDFs except the public portfolio resume
 *Resume*.pdf
+!public/assets/aistudio/Ram_Surat_Quality_Analytics_Automation_Resume_26650cca.pdf
