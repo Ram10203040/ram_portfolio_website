@@ -375,7 +375,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
               </div>
             )}
           </div>
-          <div className="space-y-4 text-[15px] leading-[1.7] text-[#B8D0DD] lg:col-span-8">
+          <div className="flex flex-col justify-center space-y-4 text-[15px] leading-[1.7] text-[#B8D0DD] lg:col-span-8">
             {project.overviewParagraphs.map((para, idx) => (
               <p key={idx}>{para}</p>
             ))}
@@ -460,7 +460,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
               </div>
             )}
           </div>
-          <ul className="space-y-4 lg:col-span-8">
+          <ul className="flex flex-col justify-center space-y-4 lg:col-span-8">
             {project.keyFindings.map((finding, idx) => (
               <li
                 key={idx}
