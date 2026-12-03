@@ -22,6 +22,7 @@ import {
   EXPERIENCE,
   IMPACT_METRICS,
   PROFILE,
+  QA_GOVERNANCE_METRICS,
   SKILL_GROUPS,
 } from '../../data/portfolioData';
 import { PROJECTS, ProjectCategory } from '../../data/projectsData';
@@ -486,11 +487,56 @@ export const PortfolioView: React.FC<PortfolioViewProps> = ({
         </section>
 
         {/* ================================================================
-            SECTION 6: INTERNAL COMPLIANCE & RISK AUDITING
+            SECTION 6: QA GOVERNANCE & TEAM COORDINATION
+           ================================================================ */}
+        <section id="qa-governance" className="scroll-mt-20 border-t border-[#132E3F] py-12 lg:py-16">
+          <div className="max-w-3xl">
+            <p className="text-xs font-medium text-[#2DD4BF]">04. QA Governance &amp; Team Coordination</p>
+            <h2
+              className="mt-2 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl"
+              style={{ textWrap: 'balance' }}
+            >
+              Audit oversight, evaluator development &amp; quality reporting
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-[#9BB7C7]">
+              Coordinated audit allocation and workload distribution across a four-member Quality team,
+              including personal audit responsibilities, across multiple accounts and organizations.
+              Consolidated daily findings and shared quality performance updates with Operations and
+              QA leadership through daily, weekly and monthly reporting.
+            </p>
+          </div>
+
+          <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {QA_GOVERNANCE_METRICS.map((metric) => (
+              <article key={metric.label} className="rounded-xl border border-[#18384D] bg-[#091E2C] p-5">
+                <p className="font-mono text-2xl font-bold text-[#2DD4BF] tabular-nums">{metric.value}</p>
+                <h3 className="mt-2 text-sm font-semibold text-white">{metric.label}</h3>
+                <p className="mt-2 text-xs leading-relaxed text-[#8AA9BA]">{metric.context}</p>
+              </article>
+            ))}
+          </div>
+
+          <div className="mt-5 rounded-xl border border-[#18384D] bg-[#091E2C] p-5">
+            <h3 className="text-sm font-semibold text-white">Governance responsibilities</h3>
+            <ul className="mt-3 grid grid-cols-1 gap-3 text-sm leading-relaxed text-[#B8D0DD] sm:grid-cols-2">
+              <li>Allocated audits across QA team members and maintained visibility of audit coverage</li>
+              <li>Consolidated daily evaluator findings and communicated trends to Operations and QA leadership</li>
+              <li>Conducted QA training and supported onboarding for new Quality Analysts</li>
+              <li>Tracked compliance observations, escalated risks and supported corrective-action follow-up</li>
+            </ul>
+          </div>
+          <p className="mt-3 text-xs leading-relaxed text-[#7E9EB0]">
+            Volume figures are approximate and reflect experience across multiple accounts and organizations;
+            they should not be read as a single concurrent team or account.
+          </p>
+        </section>
+
+        {/* ================================================================
+            SECTION 7: INTERNAL COMPLIANCE & RISK AUDITING
            ================================================================ */}
         <section id="compliance" className="scroll-mt-20 border-t border-[#132E3F] py-12 lg:py-16">
           <div className="max-w-3xl">
-            <p className="text-xs font-medium text-[#2DD4BF]">04. Compliance &amp; Risk Auditing</p>
+            <p className="text-xs font-medium text-[#2DD4BF]">05. Compliance &amp; Risk Auditing</p>
             <h2
               className="mt-2 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl"
               style={{ textWrap: 'balance' }}
@@ -522,11 +568,11 @@ export const PortfolioView: React.FC<PortfolioViewProps> = ({
         </section>
 
         {/* ================================================================
-            SECTION 7: TECHNICAL SKILLS MATRIX
+            SECTION 8: TECHNICAL SKILLS MATRIX
            ================================================================ */}
         <section id="skills" className="scroll-mt-20 border-t border-[#132E3F] py-12 lg:py-16">
           <div className="max-w-2xl">
-            <p className="text-xs font-medium text-[#2DD4BF]">05. Technical Skills</p>
+            <p className="text-xs font-medium text-[#2DD4BF]">06. Technical Skills</p>
             <h2
               className="mt-2 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl"
               style={{ textWrap: 'balance' }}
@@ -548,13 +594,13 @@ export const PortfolioView: React.FC<PortfolioViewProps> = ({
         </section>
 
         {/* ================================================================
-            SECTION 8: CONTACT SECTION
+            SECTION 9: CONTACT SECTION
            ================================================================ */}
         <section id="contact" className="scroll-mt-20 border-t border-[#132E3F] py-12 lg:py-16">
           <div className="rounded-2xl border border-[#193E54] bg-[#091E2C] p-8 lg:p-12">
             <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
               <div className="min-w-0 lg:col-span-6">
-                <p className="text-xs font-medium text-[#2DD4BF]">06. Contact</p>
+                <p className="text-xs font-medium text-[#2DD4BF]">07. Contact</p>
                 <h2
                   className="mt-2 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl"
                   style={{ textWrap: 'balance' }}
