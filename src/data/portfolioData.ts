@@ -84,10 +84,12 @@ export const EXPERIENCE: ExperienceItem[] = [
     role: 'Product Automation Support Specialist',
     period: 'Jan 2025 – Feb 2026',
     highlights: [
-      'Partnered with Operations, Quality, Training, and account stakeholders to identify workflow inefficiencies, recurring manual work, and process pain points.',
-      'Reviewed workflows and requirements to assess AI/automation opportunities, including SOP retrieval, information searching, summarization, content checks, and case documentation.',
-      'Contributed to 30+ automation and process-improvement initiatives associated with reported productivity gains of approximately 18–20%.',
-      'Documented process observations, requirements, use cases, and improvement actions to support stakeholder discussions and solution refinement.',
+      'Conducted side-by-side workflow assessments with Team Leaders, Quality Analysts, and Agents to identify manual effort, process gaps, and opportunities for AI-enabled automation.',
+      'Prepared structured automation proposal decks covering the business problem, current workflow, proposed solution, expected benefits, implementation phases, and stakeholder requirements.',
+      'Developed an AI interaction-summary use case to reduce manual After Call Work documentation, where agents spent approximately 1.5–3 minutes recording each interaction in the CRM.',
+      'Coordinated with the Digital Transformation team for technical feasibility assessment and aligned with Operations and Client Service stakeholders on proposed next steps, including client approval and solution demonstrations.',
+      'Contributed to 50+ process-improvement and automation initiatives associated with reported productivity improvements of approximately 18–20% across the workflows involved.',
+      'Documented projected benefits for proposed solutions separately from measured outcomes; for the interaction-summary use case, estimates included 2–3 minutes saved per interaction and potential improvements in customer waiting time and case abandonment.',
     ],
   },
   {
