@@ -181,6 +181,30 @@ export const SKILL_GROUPS: SkillGroup[] = [
   },
 ];
 
+
+export const QA_GOVERNANCE_METRICS = [
+  {
+    value: '4 QAs',
+    label: 'Team Audit Coordination',
+    context: 'Quality team size, including personal audit responsibilities, across multiple accounts/organizations',
+  },
+  {
+    value: '750–1,000',
+    label: 'Combined Monthly Audits',
+    context: 'Approximate monthly audit volume completed collectively by the four-QA team',
+  },
+  {
+    value: '10–20',
+    label: 'Personal Daily Audits',
+    context: 'Individual audits completed per working day',
+  },
+  {
+    value: '1–5',
+    label: 'New QA Evaluators Trained',
+    context: 'Supported onboarding and QA training for new evaluators',
+  },
+] as const;
+
 export const COMPLIANCE_AUDIT_AREAS = [
   {
     category: 'Call & Interaction Compliance',
