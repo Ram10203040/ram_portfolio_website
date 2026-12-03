@@ -488,22 +488,21 @@ export const PortfolioView: React.FC<PortfolioViewProps> = ({
         </section>
 
         {/* ================================================================
-            SECTION 6: QA GOVERNANCE & TEAM COORDINATION
+            SECTION 6: QA GOVERNANCE, PERFORMANCE MANAGEMENT & OPERATIONAL EXCELLENCE
            ================================================================ */}
         <section id="qa-governance" className="scroll-mt-20 border-t border-[#132E3F] py-12 lg:py-16">
           <div className="max-w-3xl">
-            <p className="text-xs font-medium text-[#2DD4BF]">04. QA Governance &amp; Team Coordination</p>
+            <p className="text-xs font-medium text-[#2DD4BF]">04. QA Governance &amp; Operational Excellence</p>
             <h2
               className="mt-2 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl"
               style={{ textWrap: 'balance' }}
             >
-              Audit oversight, evaluator development &amp; quality reporting
+              QA Governance, Performance Management &amp; Operational Excellence
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[#9BB7C7]">
-              Coordinated audit allocation and workload distribution across a four-member Quality team,
-              including personal audit responsibilities, across multiple accounts and organizations.
-              Consolidated daily findings and shared quality performance updates with Operations and
-              QA leadership through daily, weekly and monthly reporting.
+              A consolidated view of quality governance responsibilities across multiple accounts and
+              organizations, supported by hands-on audit delivery, functional team coordination,
+              performance analysis and stakeholder reporting.
             </p>
           </div>
 
@@ -517,12 +516,54 @@ export const PortfolioView: React.FC<PortfolioViewProps> = ({
             ))}
           </div>
 
-          <div className="mt-5 rounded-xl border border-[#18384D] bg-[#091E2C] p-5">
-            <h3 className="text-sm font-semibold text-white">Governance responsibilities</h3>
+          <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+            <article className="rounded-xl border border-[#18384D] bg-[#091E2C] p-6">
+              <h3 className="font-display text-base font-bold text-white">Quality Performance Reporting</h3>
+              <p className="mt-3 text-sm leading-relaxed text-[#B8D0DD]">
+                Prepared weekly and monthly QA dashboards covering agent and Team Leader performance,
+                lines of business, support channels, quality scores, recurring defects and performance trends.
+              </p>
+            </article>
+
+            <article className="rounded-xl border border-[#18384D] bg-[#091E2C] p-6">
+              <h3 className="font-display text-base font-bold text-white">Bottom-Quartile Performance Audits</h3>
+              <p className="mt-3 text-sm leading-relaxed text-[#B8D0DD]">
+                Conducted focused audits of bottom-quartile agents to identify individual performance gaps,
+                recurring defects and improvement areas requiring targeted coaching or follow-up.
+              </p>
+            </article>
+
+            <article className="rounded-xl border border-[#18384D] bg-[#091E2C] p-6">
+              <h3 className="font-display text-base font-bold text-white">DSAT Analysis &amp; Root Cause Analysis</h3>
+              <p className="mt-3 text-sm leading-relaxed text-[#B8D0DD]">
+                Reviewed dissatisfied customer interactions, identified contributing process, knowledge
+                and execution issues, and documented root causes behind negative customer outcomes.
+              </p>
+            </article>
+
+            <article className="rounded-xl border border-[#18384D] bg-[#091E2C] p-6">
+              <h3 className="font-display text-base font-bold text-white">Corrective Actions &amp; Stakeholder Governance</h3>
+              <p className="mt-3 text-sm leading-relaxed text-[#B8D0DD]">
+                Shared audit findings, performance trends and recommended corrective actions with Operations,
+                Training and QA leadership; consolidated daily findings and supported follow-up on improvement areas.
+              </p>
+            </article>
+
+            <article className="rounded-xl border border-[#18384D] bg-[#091E2C] p-6 md:col-span-2 lg:col-span-1">
+              <h3 className="font-display text-base font-bold text-white">Internal Compliance &amp; Audit Risk</h3>
+              <p className="mt-3 text-sm leading-relaxed text-[#B8D0DD]">
+                Identified potential call avoidance, survey manipulation, inaccurate ticket dispositions,
+                customer-data exposure and other process-integrity risks for appropriate escalation.
+              </p>
+            </article>
+          </div>
+
+          <div className="mt-6 rounded-xl border border-[#18384D] bg-[#091E2C] p-5">
+            <h3 className="text-sm font-semibold text-white">Functional team coordination</h3>
             <ul className="mt-3 grid grid-cols-1 gap-3 text-sm leading-relaxed text-[#B8D0DD] sm:grid-cols-2">
-              <li>Allocated audits across QA team members and maintained visibility of audit coverage</li>
+              <li>Coordinated audit allocation across a four-member Quality team, while retaining personal audit responsibilities</li>
               <li>Consolidated daily evaluator findings and communicated trends to Operations and QA leadership</li>
-              <li>Conducted QA training and supported onboarding for new Quality Analysts</li>
+              <li>Supported onboarding and QA training for 1–5 new Quality Analysts</li>
               <li>Tracked compliance observations, escalated risks and supported corrective-action follow-up</li>
             </ul>
           </div>
@@ -530,6 +571,23 @@ export const PortfolioView: React.FC<PortfolioViewProps> = ({
             Volume figures are approximate and reflect experience across multiple accounts and organizations;
             they should not be read as a single concurrent team or account.
           </p>
+
+          <div className="mt-6 flex flex-wrap gap-3">
+            <button
+              type="button"
+              onClick={() => onSelectProject('enterprise-contact-center-qa')}
+              className="inline-flex items-center gap-2 rounded-lg bg-[#2DD4BF] px-4 py-2.5 text-xs font-semibold text-[#051822] transition-colors hover:bg-[#5EEAD4]"
+            >
+              View Contact Center QA Dashboard <ArrowRight className="h-3.5 w-3.5" />
+            </button>
+            <button
+              type="button"
+              onClick={() => onSelectProject('qa-calibration-dashboard')}
+              className="inline-flex items-center gap-2 rounded-lg border border-[#22506B] bg-[#0C2739] px-4 py-2.5 text-xs font-medium text-[#E6F1F5] transition-colors hover:border-[#2DD4BF]"
+            >
+              View QA Calibration Dashboard <ArrowRight className="h-3.5 w-3.5" />
+            </button>
+          </div>
         </section>
 
         {/* ================================================================
